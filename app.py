@@ -34,7 +34,7 @@ if user_prompt := st.chat_input("Qwame you can ask me anything..."):
     # Generate and show AI reply
     with st.chat_message("assistant"):
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash-lite",
             contents=[m["content"] for m in st.session_state.messages],
             config=types.GenerateContentConfig(
                 system_instruction=SYSTEM_PROMPT
